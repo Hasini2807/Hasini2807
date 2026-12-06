@@ -2,100 +2,93 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,24&height=200&section=header&text=Hasini%20Pathivada&fontSize=50&fontColor=fff&animation=fadeIn" width="100%" />
 </div>
 
-<h2 align="center">✨ Building the Future — One Repo at a Time ✨</h2>
+<h3 align="center">Computer Science undergraduate · Applied AI, computer vision & full-stack systems</h3>
 
 <p align="center">
-  <a href="https://github.com/Hasini2807/project-zenith">
-    <img src="https://img.shields.io/badge/Project_Zenith-Celestial_Awareness-6c63ff?style=for-the-badge&logo=starship&logoColor=white" />
-  </a>
+  I build systems end-to-end — data, model, evaluation, and the interface that makes the result
+  inspectable. I care more about <b>why a model fails</b> than about a demo that works once.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/D3.js-F9A03C?style=flat-square&logo=d3.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <a href="mailto:pathivadahasini@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/hasini-pathivada"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/Hasini2807"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
----
-
-<table align="center">
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=Hasini2807&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6c63ff&icon_color=6c63ff" width="100%" />
-      <br/>
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=Hasini2807&theme=tokyonight&hide_border=true&background=0D1117&ring=6c63ff&fire=6c63ff&currStreakLabel=6c63ff" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hasini2807&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6c63ff" width="100%" />
-      <br/><br/>
-      <img src="https://github-profile-trophy.vercel.app/?username=Hasini2807&theme=discord&no-frame=true&column=3&margin-w=15&margin-h=15" width="100%" />
-    </td>
-  </tr>
-</table>
+<p align="center"><i>Open to internships and entry-level opportunities in ML/AI, data, and software engineering.</i></p>
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured work
 
-<table align="center">
-  <tr>
-    <td align="center" width="100%">
-      <h2>🌟 <a href="https://github.com/Hasini2807/project-zenith">Project Zenith</a></h2>
-      <p><b>Real-Time Celestial Awareness Platform</b></p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
-        <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white" />
-        <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" />
-        <img src="https://img.shields.io/badge/D3.js-F9A03C?style=flat-square&logo=d3.js&logoColor=white" />
-      </p>
-      <p align="left">
-        🌍 <b>3D Interactive Globe</b> — Day/night terminator, atmospheric glow, real-time satellite tracking<br/>
-        🛰️ <b>10+ Tracked Satellites</b> — ISS, Starlink, NOAA, Hubble — live SGP4 propagation<br/>
-        ⭐ <b>D3 Star Chart</b> — Constellation lines, planet positions, moon phase<br/>
-        🗺️ <b>Leaflet Dark Map</b> — Search with autocomplete, click-to-pin location<br/>
-        📡 <b>Satellite Pass Timeline</b> — D3 visualization of upcoming visible passes<br/>
-        🌙 <b>Celestial Events</b> — Moon phase, meteor showers, planetary alignments
-      </p>
-      <p>
-        <a href="https://github.com/Hasini2807/project-zenith">🔗 View Repository</a>
-      </p>
-    </td>
-  </tr>
-</table>
+### Multi-Modal Quality Inspection — Vision + NLP
+**Steel-defect detection that fuses the camera image with the inspector's written note.**
+
+- Benchmarked **5 systems** — vision-only, text-only, early fusion, late fusion, confidence-gated — on one held-out split
+- **91.3% pooled accuracy** across 8 camera conditions vs **77.0%** for vision alone; no catastrophic failure mode
+- Early fusion wins on mild corruptions but collapses to **30.6%** on sensor noise — reported, not hidden
+- **25 automated tests**, explainable Flask demo with Grad-CAM and note attribution, reproducible public-data pipeline
+
+`Python` · `PyTorch` · `scikit-learn` · `Flask` · `SQLite`
+
+**[Repository](https://github.com/Hasini2807/project33-multimodal-qi)** · **[Results](https://github.com/Hasini2807/project33-multimodal-qi/blob/main/reports/metrics.md)**
 
 ---
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hasini2807&bg_color=0D1117&color=6c63ff&line=6c63ff&point=ffffff&area=true&hide_border=true" width="95%" />
-</div>
+### Project Zenith — Real-Time Celestial Awareness
+**Pick any location on Earth and see what is above it right now.**
+
+- 3D globe with day/night terminator, atmospheric glow and live satellite tracking
+- SGP4 orbital propagation for the ISS and 10 satellites, with orbit paths
+- D3 star chart, satellite-pass timeline, moon phase and celestial events
+- Debounced location search with a Leaflet dark map
+
+`Next.js 16` · `TypeScript` · `Three.js` · `D3.js` · `Leaflet`
+
+**[Repository](https://github.com/Hasini2807/project-zenith)**
 
 ---
 
-## 📫 Connect
+### Inventory Control System — Full-Stack CRUD
+**Inventory, orders, suppliers and stock movements behind role-based access.**
+
+- React + Node/Express front end and API, MySQL schema with stored procedures and triggers
+- JWT authentication, role authorisation, and report queries
+- Stock-value functions and order workflows implemented in the database
+
+`React` · `Node.js` · `Express` · `MySQL`
+
+**[Repository](https://github.com/Hasini2807/inventory-control-system)**
+
+---
+
+## 🧰 Toolbox
+
+| Area | Tools |
+|---|---|
+| **Languages** | Python, TypeScript / JavaScript, Java, SQL |
+| **AI / ML** | PyTorch, scikit-learn, NumPy, pandas, Matplotlib; calibration, ablation and robustness testing |
+| **Web** | React, Next.js, Node/Express, Flask, Tailwind CSS |
+| **Data** | MySQL, SQLite, schema design, stored procedures |
+| **Engineering** | Git / GitHub, Linux, pytest, reproducible experiment pipelines |
+
+---
+
+## 📊 GitHub
 
 <p align="center">
-  <a href="https://github.com/Hasini2807">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="mailto:hasini@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/hasini-pathivada">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+  <img src="https://github-readme-stats.vercel.app/api?username=Hasini2807&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6c63ff&icon_color=6c63ff&count_private=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hasini2807&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6c63ff&langs_count=6" height="165" />
 </p>
 
 ---
+
+## 📫 Contact
+
+- **Email:** [pathivadahasini@gmail.com](mailto:pathivadahasini@gmail.com)
+- **LinkedIn:** [in/hasini-pathivada](https://www.linkedin.com/in/hasini-pathivada)
+- **Best place to start:** [project33-multimodal-qi](https://github.com/Hasini2807/project33-multimodal-qi) — the README states the claim, the limitations, and how to reproduce every number.
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,24&height=120&section=footer" width="100%" />
-  <br/>
-  <img src="https://komarev.com/ghpvc/?username=Hasini2807&color=6c63ff&style=flat-square&label=Profile+Views" />
 </div>
